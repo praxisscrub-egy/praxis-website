@@ -1,0 +1,6 @@
+{
+  "name": "Praxis Scrubs Store",
+  "description": "اكتشف مجموعة Praxis من ملابس السكراب الطبية للرجال والنساء، مصممة لتوفير الراحة والأناقة للأطباء والتمريض. أقمشة عالية الجودة، جميع المقاسات، توصيل لكل محافظات مصر والدفع عند الاستلام.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
